@@ -5,13 +5,17 @@
   "author": "iniestarchen",
   "license": "Apache-2.0",
   "description": "Estimate Re(<psi|U|psi>) for U=Z gate using a single ancilla qubit.",
+  "owner": "openqc",
+  "scope": "catalog",
+  "access": "open",
+  "implementation_mode": "catalog_synced",
   "industries": [
-    "education"
+    "foundational"
   ],
   "techniques": [
     "gate"
   ],
-  "difficulty": "beginner",
+  "difficulty": "intermediate",
   "computation_model": "gate",
   "algorithm_type": "circuit",
   "qubit_count": 2,
@@ -20,9 +24,10 @@
     "expectation-value",
     "ancilla"
   ],
-  "access": "open",
-  "source": "official",
   "metadata": {
     "year_introduced": 1997
-  }
+  },
+  "circuit_qasm_path": "circuit.qasm",
+  "template_path": "template.py",
+  "status": "available"
 }
